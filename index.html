@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="./assets/js/script.js" defer></script>
+    <title>Frontend Mentor | Age calculator app</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <form action="get" class="date-form">
+          <div class="input-group">
+            <label for="day" class="dayLabel">DAY</label>
+            <input
+              type="text"
+              id="day"
+              name="day"
+              required
+              inputmode="numeric"
+              maxlength="2"
+              placeholder="DD"
+            />
+            <span class="error-msg"></span>
+          </div>
+
+          <div class="input-group">
+            <label for="month" class="monthLabel">MONTH</label>
+            <input
+              type="text"
+              id="month"
+              name="months"
+              required
+              inputmode="numeric"
+              maxlength="2"
+              placeholder="MM"
+            />
+            <span class="error-msg"></span>
+          </div>
+
+          <div class="input-group">
+            <label for="year" class="yearLabel">YEAR</label>
+            <input
+              type="text"
+              id="year"
+              name="years"
+              required
+              inputmode="numeric"
+              maxlength="4"
+              placeholder="YYYY"
+            />
+            <span class="error-msg"></span>
+          </div>
+        </form>
+
+        <div class="separator">
+          <hr />
+          <button class="btn">
+            <img src="./assets/images/icon-arrow.svg" alt="fleche" />
+          </button>
+        </div>
+        <div>
+          <p><span class="years">- -</span> years</p>
+          <p><span class="months">- -</span> months</p>
+          <p><span class="days">- -</span> days</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

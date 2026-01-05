@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: hsl(0, 0%, 94%);
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  background-color: white;
+  border-radius: 30px;
+  border-bottom-right-radius: 100px;
+  width: 100%;
+  max-width: 450px;
+  padding: 3rem 2rem;
+}
+
+form {
+  display: flex;
+  gap: 1rem;
+}
+
+form div {
+  display: flex;
+  flex-direction: column;
+  max-width: 90px;
+}
+
+label {
+  color: hsl(0, 1%, 44%);
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+input {
+  padding: 0.8rem;
+  border: 1px solid hsl(0, 0%, 86%);
+  border-radius: 8px;
+  color: hsl(0, 0%, 0%);
+  font-weight: 700;
+  width: 100px;
+  font-size: large;
+  caret-color: hsl(259, 100%, 65%);
+  outline: none;
+}
+
+input:focus {
+  border: 1px solid hsl(259, 100%, 65%);
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: 4rem 0;
+  width: 100%;
+}
+
+hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid hsl(0, 0%, 86%);
+}
+
+.btn {
+  background-color: hsl(259, 100%, 65%);
+  border: none;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.btn img {
+  width: 30px;
+}
+
+.btn:hover {
+  background-color: hsl(0, 0%, 0%);
+}
+
+div p {
+  font-weight: 800;
+  font-size: 50px;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.years, .months, .days {
+  color: hsl(259, 100%, 65%);
+}
+
+.input-group.error label {
+  color: hsl(0, 100%, 67%);
+}
+
+.input-group.error input {
+  border-color: hsl(0, 100%, 67%);
+}
+
+.error-msg {
+  color: hsl(0, 100%, 67%);
+  display: none;
+  font-style: italic;
+  font-size: 12px;
+}
+
+.input-group.error .error-msg {
+  display: block;
+}
+
+@media screen and (min-width: 768px) {
+  section {
+    width: 1750px;
+    padding: 4rem;
+  }
+
+  .btn {
+    left: auto;
+    right: 0;
+    transform: none;
+  }
+}
